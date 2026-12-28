@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mase Boaten
 
-<!--
-**TheRealMSS/TheRealMSS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer in Kumasi, Ghana. I build complete products with React, TypeScript and Node.js.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**School Activities** (private repository)
+A staff dashboard and parent progress pages built for Maria Montessori School, Kumasi. React, TypeScript, Firebase, Cloudflare Workers.
+
+**DASH** · [live demo](https://rideshare-bus-app.vercel.app)
+Bus booking for Ghana with seat selection, Mobile Money and card payments (test mode) and QR tickets. React, Express, MySQL, Redis.
+
+**Lexi**
+A Mac app that turns podcasts, videos and articles into vocabulary flashcards. Tauri, TypeScript, Cloudflare Workers.
+
+## Tools
+
+JavaScript · TypeScript · React · Node.js · Express · Cloudflare Workers · MySQL · PostgreSQL · Docker
+
+## Contact
+
+therealmss@proton.me
