@@ -2,6 +2,8 @@
 
 Full-stack developer in Kumasi, Ghana. I build complete products with React, TypeScript and Node.js.
 
+[Portfolio](https://portfolio-gamma-two-lwi98hwk1g.vercel.app)
+
 ## Selected work
 
 **School Activities** (private repository)
