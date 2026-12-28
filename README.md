@@ -9,7 +9,7 @@ Full-stack developer in Kumasi, Ghana. I build complete products with React, Typ
 **School Activities** (private repository)
 A staff dashboard and parent progress pages built for Maria Montessori School, Kumasi. React, TypeScript, Firebase, Cloudflare Workers.
 
-**DASH** · [live demo](https://rideshare-bus-app.vercel.app)
+**DASH** · [demo video](https://portfolio-gamma-two-lwi98hwk1g.vercel.app/dash-demo.mp4)
 Bus booking for Ghana with seat selection, Mobile Money and card payments (test mode) and QR tickets. React, Express, MySQL, Redis.
 
 **Lexi**
